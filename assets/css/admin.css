@@ -1,0 +1,236 @@
+/* ==========================================================================
+   WBrandedUSA Scoped Admin Settings Stylesheet
+   ========================================================================== */
+
+.wbu-admin-wrap {
+	max-width: 1040px;
+	margin: 20px 20px 40px 0;
+}
+
+.wbu-admin-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 22px 26px;
+	margin-bottom: 22px;
+	background: linear-gradient(135deg, #0d1016 0%, #1a212d 100%);
+	color: #f8f6f2;
+	border-radius: 14px;
+	border: 1px solid rgba(201, 179, 140, 0.35);
+}
+
+.wbu-admin-brand {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.wbu-admin-crest {
+	border-radius: 10px;
+	border: 1px solid rgba(201, 179, 140, 0.65);
+	flex-shrink: 0;
+}
+
+.wbu-admin-header h1 {
+	color: #f8f6f2;
+	margin: 0 0 4px;
+	padding: 0;
+	font-size: 22px;
+	font-weight: 600;
+}
+
+.wbu-admin-subtitle {
+	margin: 0;
+	color: #c8c3b8;
+	max-width: 660px;
+	font-size: 13.5px;
+}
+
+.wbu-admin-version {
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 999px;
+	background: rgba(201, 179, 140, 0.18);
+	color: #e6d6b8;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.wbu-admin-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	padding: 22px 26px;
+	margin-bottom: 20px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.wbu-admin-card h2 {
+	margin-top: 0;
+	font-size: 17px;
+	color: #141d26;
+}
+
+.wbu-preset-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin-top: 16px;
+}
+
+.wbu-preset-tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 14px;
+	border: 2px solid #dcdcde;
+	border-radius: 12px;
+	background: #fbfbfc;
+	cursor: pointer;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wbu-preset-tile:hover {
+	border-color: #646970;
+}
+
+.wbu-preset-tile.is-selected {
+	border-color: #141d26;
+	background: #ffffff;
+	box-shadow: 0 6px 18px rgba(20, 29, 38, 0.10);
+}
+
+/* Keyboard accessibility focus indicator on preset tiles */
+.wbu-preset-tile:focus-within {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.wbu-preset-radio {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	pointer-events: none;
+}
+
+.wbu-preset-swatch {
+	position: relative;
+	height: 58px;
+	border-radius: 8px;
+	border: 1px solid rgba(0, 0, 0, 0.10);
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wbu-preset-swatch-card {
+	width: 68%;
+	height: 30px;
+	border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.wbu-preset-swatch-dot {
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	width: 14px;
+	height: 14px;
+	border-radius: 999px;
+	border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+.wbu-preset-title {
+	font-weight: 600;
+	font-size: 14.5px;
+	color: #141d26;
+}
+
+.wbu-preset-desc {
+	font-size: 12px;
+	line-height: 1.45;
+	color: #50575e;
+}
+
+.wbu-checkbox-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wbu-range-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.wbu-range-wrap input[type="range"] {
+	width: 240px;
+}
+
+.wbu-range-wrap output {
+	min-width: 48px;
+	font-weight: 600;
+	color: #141d26;
+}
+
+.wbu-color-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 14px;
+	margin-top: 12px;
+}
+
+.wbu-color-item {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.wbu-color-item label {
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.wbu-inline-inputs,
+.wbu-showcase-override-row,
+.wbu-media-field {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.wbu-seo-status-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.wbu-status-badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 5px 12px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: #2c3338;
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.wbu-status-badge--ok {
+	background: #e6f4ea;
+	color: #137333;
+}
+
+.wbu-seo-links {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}

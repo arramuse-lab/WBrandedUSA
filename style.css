@@ -1,0 +1,22 @@
+/*
+Theme Name: WBrandedUSA
+Theme URI: https://github.com/arramuse-lab/WBrandedUSA
+Author: Arramuse Lab
+Author URI: https://github.com/arramuse-lab
+Description: WBrandedUSA is an ultra-fast, WordPress.org-compliant luxury fashion lookbook and WooCommerce classic WordPress theme featuring an interactive full-bleed studio lookbook hero stage, floating product quick-bar, Collections and Product Details modals, four 1-click CSS custom property presets (Liquid Glass, Studio Lookbook, Editorial Flat Box, and Midnight Gold Glass) under Appearance -> WBrandedUSA Settings, customizable About Us brand footer, native Social Links Menu, self-hosted SIL OFL 1.1 WOFF2 fonts (Inter + Archivo), priority LCP preloading, 0.000 CLS architecture, WCAG AA keyboard accessibility, and strict WordPress.org theme-territory separation.
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wbrandedusa
+Tags: e-commerce, blog, one-column, two-columns, left-sidebar, right-sidebar, grid-layout, block-patterns, block-styles, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, sticky-post, theme-options, threaded-comments, translation-ready
+
+WBrandedUSA WordPress Theme, Copyright 2026 Arramuse Lab
+WBrandedUSA is distributed under the terms of the GNU GPLv2 or later.
+*/
+
+/*
+ * Front-end styles are loaded from assets/css/theme.css and versioned via WBRANDEDUSA_VERSION.
+ */
