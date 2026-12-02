@@ -178,6 +178,8 @@ function wbrandedusa_get_default_options() {
 		'about_wa_digits'      => '628129859997',
 		'about_location'       => '📍 Jakarta, ID',
 		'footer_copyright'     => 'Copyright @ Komara 2026',
+		'footer_credit_label'  => 'Developed by Komara',
+		'footer_credit_url'    => 'https://github.com/arramuse-lab',
 		'custom_hero_image_1'  => '',
 		'custom_hero_image_2'  => '',
 		'custom_hero_image_3'  => '',
@@ -290,6 +292,7 @@ function wbrandedusa_sanitize_options( $input ) {
 		'about_wa_display',
 		'about_location',
 		'footer_copyright',
+		'footer_credit_label',
 		'showcase_title_1',
 		'showcase_price_1',
 		'showcase_title_2',
@@ -303,7 +306,8 @@ function wbrandedusa_sanitize_options( $input ) {
 		$out[ $tkey ] = isset( $input[ $tkey ] ) ? sanitize_text_field( $input[ $tkey ] ) : $defaults[ $tkey ];
 	}
 
-	$out['about_handle_url'] = isset( $input['about_handle_url'] ) ? esc_url_raw( $input['about_handle_url'] ) : $defaults['about_handle_url'];
+	$out['about_handle_url']  = isset( $input['about_handle_url'] ) ? esc_url_raw( $input['about_handle_url'] ) : $defaults['about_handle_url'];
+	$out['footer_credit_url'] = isset( $input['footer_credit_url'] ) ? esc_url_raw( $input['footer_credit_url'] ) : $defaults['footer_credit_url'];
 
 	$wa_digits              = isset( $input['about_wa_digits'] ) ? preg_replace( '/[^0-9]/', '', (string) $input['about_wa_digits'] ) : $defaults['about_wa_digits'];
 	$out['about_wa_digits'] = $wa_digits ? $wa_digits : $defaults['about_wa_digits'];
@@ -727,6 +731,13 @@ function wbrandedusa_render_settings_page() {
 						<tr>
 							<th scope="row"><label for="wbu-footer-copy"><?php esc_html_e( 'Footer Copyright Text', 'wbrandedusa' ); ?></label></th>
 							<td><input type="text" id="wbu-footer-copy" name="wbrandedusa_options[footer_copyright]" value="<?php echo esc_attr( $opts['footer_copyright'] ); ?>" class="regular-text" placeholder="Copyright @ Komara 2026"></td>
+						</tr>
+						<tr>
+							<th scope="row"><label for="wbu-footer-credit"><?php esc_html_e( 'Footer Credit & GitHub Link', 'wbrandedusa' ); ?></label></th>
+							<td class="wbu-inline-inputs">
+								<input type="text" id="wbu-footer-credit" name="wbrandedusa_options[footer_credit_label]" value="<?php echo esc_attr( $opts['footer_credit_label'] ); ?>" class="regular-text" placeholder="Developed by Komara">
+								<input type="url" id="wbu-footer-credit-url" name="wbrandedusa_options[footer_credit_url]" value="<?php echo esc_url( $opts['footer_credit_url'] ); ?>" class="regular-text" placeholder="https://github.com/arramuse-lab">
+							</td>
 						</tr>
 					</tbody>
 				</table>

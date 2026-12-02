@@ -60,9 +60,9 @@ Switch instantaneously between **Liquid Glass** (default), **Studio Lookbook**, 
 
 | Package | Version | Branch / Download |
 | --- | --- | --- |
-| **WBrandedUSA Theme (`wbrandedusa.zip`)** | `1.0.2` | [`downloads/wbrandedusa.zip`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/wbrandedusa.zip) |
-| **WBrandedUSA Companion Plugin (`wbrandedusa-companion.zip`)** | `1.0.0` | [`downloads/wbrandedusa-companion.zip`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/wbrandedusa-companion.zip) |
-| **SHA-256 Checksums** | `1.0.2` | [`downloads/SHA256SUMS.txt`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/SHA256SUMS.txt) |
+| **WBrandedUSA Theme (`wbrandedusa.zip`)** | `1.0.3` | [`downloads/wbrandedusa.zip`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/wbrandedusa.zip) |
+| **WBrandedUSA Companion Plugin (`wbrandedusa-companion.zip`)** | `1.0.1` | [`downloads/wbrandedusa-companion.zip`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/wbrandedusa-companion.zip) |
+| **SHA-256 Checksums** | `1.0.3` | [`downloads/SHA256SUMS.txt`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/SHA256SUMS.txt) |
 
 ### Quick Install
 1. Download [`wbrandedusa.zip`](https://github.com/arramuse-lab/WBrandedUSA/raw/downloads/wbrandedusa.zip).

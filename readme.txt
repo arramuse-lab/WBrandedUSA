@@ -3,7 +3,7 @@ Contributors: arramuselab
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,11 @@ Go to **Appearance -> WBrandedUSA Settings** and scroll to the **About Us Footer
 WBrandedUSA does not collect, store, track, or transmit any personal user data, analytics, or telemetry. All fonts (`Inter` and `Archivo`) and inline SVG icons are self-hosted inside the theme directory, so visitors' browsers make zero external requests to Google Fonts or third-party CDNs. Optional local demo bag items on the non-WooCommerce showcase use browser `localStorage` only and never transmit data to any server.
 
 == Changelog ==
+
+= 1.0.3 =
+* Added customizable Footer Credit (`Developed by Komara`) linking to GitHub (`https://github.com/arramuse-lab`) in the footer bar and Appearance -> WBrandedUSA Settings.
+* Added fourth custom `register_block_style()` (`core/image` -> Liquid Glass Studio Frame) mirrored in both front-end and editor stylesheets (0 REQUIRED, 0 WARNING, 0 RECOMMENDED in official `WordPress/theme-check`).
+* Paired with WBrandedUSA Companion `1.0.1` featuring complete Technical SEO, Schema.org `@graph` with `BreadcrumbList`, `wp_robots`, Open Graph/Twitter Cards, WooCommerce `MerchantReturnPolicy`, and 5-plugin Auto-Yield.
 
 = 1.0.2 =
 * Fixed iOS Safari mobile Quick View modal layout (switched scrolling modal body from CSS Grid to flex column with explicit image container geometry so product photo and details never overlap).

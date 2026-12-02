@@ -43,6 +43,14 @@ function wbrandedusa_register_block_styles() {
 			'label' => __( 'Lookbook Hairline Outline', 'wbrandedusa' ),
 		)
 	);
+
+	register_block_style(
+		'core/image',
+		array(
+			'name'  => 'wbrandedusa-studio-frame',
+			'label' => __( 'Liquid Glass Studio Frame', 'wbrandedusa' ),
+		)
+	);
 }
 add_action( 'init', 'wbrandedusa_register_block_styles' );
 

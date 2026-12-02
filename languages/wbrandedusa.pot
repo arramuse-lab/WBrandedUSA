@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WBrandedUSA 1.0.2\n"
+"Project-Id-Version: WBrandedUSA 1.0.3\n"
 "Report-Msgid-Bugs-To: https://github.com/arramuse-lab/WBrandedUSA/issues\n"
-"POT-Creation-Date: 2026-12-02 09:13+0000\n"
+"POT-Creation-Date: 2026-12-02 09:41+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -114,59 +114,59 @@ msgstr ""
 msgid "100% Authentic New York Sourced · Jakarta, Indonesia"
 msgstr ""
 
-#: footer.php:156
+#: footer.php:169
 msgid "NEW YORK AUTHENTIC · CURATED LOOKS"
 msgstr ""
 
-#: footer.php:157 header.php:45
+#: footer.php:170 header.php:45
 msgid "Collections"
 msgstr ""
 
-#: footer.php:159
+#: footer.php:172
 msgid "Close Collections dialog"
 msgstr ""
 
-#: footer.php:208
+#: footer.php:221
 msgid "Close Product Details dialog"
 msgstr ""
 
-#: footer.php:233
+#: footer.php:246
 msgid "Select Size"
 msgstr ""
 
-#: footer.php:234
+#: footer.php:247
 msgid "Size: S"
 msgstr ""
 
-#: footer.php:248
+#: footer.php:261
 msgid "Add to Bag"
 msgstr ""
 
-#: footer.php:258 inc/setup.php:176
+#: footer.php:271 inc/setup.php:176
 msgid "Order via WhatsApp"
 msgstr ""
 
-#: footer.php:262
+#: footer.php:275
 msgid "Authentic USA sourcing · Readystock ships from Jakarta, PO arrives in 3–4 weeks."
 msgstr ""
 
-#: footer.php:280
+#: footer.php:293
 msgid "WBRANDEDUSA CONCIERGE BAG"
 msgstr ""
 
-#: footer.php:281
+#: footer.php:294
 msgid "Shopping Bag"
 msgstr ""
 
-#: footer.php:283
+#: footer.php:296
 msgid "Close Shopping Bag dialog"
 msgstr ""
 
-#: footer.php:298
+#: footer.php:311
 msgid "Send Order via WhatsApp"
 msgstr ""
 
-#: footer.php:301
+#: footer.php:314
 msgid "Clear bag"
 msgstr ""
 
@@ -243,7 +243,7 @@ msgstr ""
 msgid "Why Shop with WBrandedUSA"
 msgstr ""
 
-#: front-page.php:244 inc/block-styles-patterns.php:102
+#: front-page.php:244 inc/block-styles-patterns.php:110
 msgid "100% Authentic USA"
 msgstr ""
 
@@ -251,7 +251,7 @@ msgstr ""
 msgid "Established in New York, USA since 2024. Every designer knit, handbag, and apparel drop is hand-selected directly from official US boutiques."
 msgstr ""
 
-#: front-page.php:252 inc/block-styles-patterns.php:105
+#: front-page.php:252 inc/block-styles-patterns.php:113
 msgid "Readystock & PO 3–4 Weeks"
 msgstr ""
 
@@ -411,7 +411,7 @@ msgstr ""
 msgid "Open WBrandedUSA Settings"
 msgstr ""
 
-#: inc/admin-notice.php:145 inc/settings.php:823
+#: inc/admin-notice.php:145 inc/settings.php:834
 msgid "Activate WBrandedUSA Companion"
 msgstr ""
 
@@ -435,55 +435,59 @@ msgstr ""
 msgid "Lookbook Hairline Outline"
 msgstr ""
 
-#: inc/block-styles-patterns.php:59
+#: inc/block-styles-patterns.php:51
+msgid "Liquid Glass Studio Frame"
+msgstr ""
+
+#: inc/block-styles-patterns.php:67
 msgid "WBrandedUSA Boutique"
 msgstr ""
 
-#: inc/block-styles-patterns.php:71
+#: inc/block-styles-patterns.php:79
 msgid "NEW YORK AUTHENTIC · READYSTOCK & PO"
 msgstr ""
 
-#: inc/block-styles-patterns.php:74
+#: inc/block-styles-patterns.php:82
 msgid "Curated Luxury Pieces Sourced Directly from New York"
 msgstr ""
 
-#: inc/block-styles-patterns.php:77
+#: inc/block-styles-patterns.php:85
 msgid "Discover readystock essentials in Jakarta or reserve authentic US designer pieces with an estimated 3–4 week pre-order arrival."
 msgstr ""
 
-#: inc/block-styles-patterns.php:82
+#: inc/block-styles-patterns.php:90
 msgid "Explore Collection"
 msgstr ""
 
-#: inc/block-styles-patterns.php:92
+#: inc/block-styles-patterns.php:100
 msgid "Liquid Glass Lookbook Banner"
 msgstr ""
 
-#: inc/block-styles-patterns.php:93
+#: inc/block-styles-patterns.php:101
 msgid "A frosted Liquid Glass callout banner for seasonal New York drops and pre-order announcements."
 msgstr ""
 
-#: inc/block-styles-patterns.php:102
+#: inc/block-styles-patterns.php:110
 msgid "Hand-picked directly from official boutiques and authorized department stores in New York since 2024."
 msgstr ""
 
-#: inc/block-styles-patterns.php:105
+#: inc/block-styles-patterns.php:113
 msgid "Immediate Jakarta dispatch for readystock pieces and reliable air cargo pre-orders arriving in 3–4 weeks."
 msgstr ""
 
-#: inc/block-styles-patterns.php:108
+#: inc/block-styles-patterns.php:116
 msgid "Personal Concierge"
 msgstr ""
 
-#: inc/block-styles-patterns.php:108
+#: inc/block-styles-patterns.php:116
 msgid "Direct sizing advice and personal shopping assistance via WhatsApp and Threads from our Jakarta team."
 msgstr ""
 
-#: inc/block-styles-patterns.php:116
+#: inc/block-styles-patterns.php:124
 msgid "Boutique Authenticity Pillars"
 msgstr ""
 
-#: inc/block-styles-patterns.php:117
+#: inc/block-styles-patterns.php:125
 msgid "Three Liquid Glass feature cards highlighting New York authenticity, Readystock & PO ETA, and personal concierge service."
 msgstr ""
 
@@ -548,236 +552,240 @@ msgstr ""
 msgid "Relaxed cotton-blend crewneck sweatshirt accented with an iconic crystal-embellished Choupette motif and signature Karl Lagerfeld Paris lettering. Effortless New York off-duty luxury."
 msgstr ""
 
-#: inc/settings.php:455 inc/settings.php:456
+#: inc/settings.php:459 inc/settings.php:460
 msgid "WBrandedUSA Settings"
 msgstr ""
 
-#: inc/settings.php:498
+#: inc/settings.php:502
 msgid "Select Showcase Image"
 msgstr ""
 
-#: inc/settings.php:499
+#: inc/settings.php:503
 msgid "Use Image"
 msgstr ""
 
-#: inc/settings.php:500
+#: inc/settings.php:504
 msgid "Reset to bundled default"
 msgstr ""
 
-#: inc/settings.php:527
+#: inc/settings.php:531
 msgid "WBrandedUSA Emblem"
 msgstr ""
 
-#: inc/settings.php:533
+#: inc/settings.php:537
 msgid "WBrandedUSA Theme Settings"
 msgstr ""
 
-#: inc/settings.php:535
+#: inc/settings.php:539
 msgid "Switch effortlessly between Liquid Glass, Studio Lookbook, Editorial Flat Box, and Midnight Gold Glass presets, customize lookbook pieces, and edit your About Us footer."
 msgstr ""
 
 #. translators: %s: Theme version number.
-#: inc/settings.php:542
+#: inc/settings.php:546
 msgid "Version %s"
 msgstr ""
 
-#: inc/settings.php:554
+#: inc/settings.php:558
 msgid "1-Click Visual Presets"
 msgstr ""
 
-#: inc/settings.php:556
+#: inc/settings.php:560
 msgid "Selecting a preset populates all surface, glass, blur, radius, and WCAG AA color controls below. Fine-tune any individual token before saving."
 msgstr ""
 
-#: inc/settings.php:585
+#: inc/settings.php:589
 msgid "Liquid Glass, Surface & Layout Controls"
 msgstr ""
 
-#: inc/settings.php:590
+#: inc/settings.php:594
 msgid "Blog & Archive Sidebar"
 msgstr ""
 
-#: inc/settings.php:594
+#: inc/settings.php:598
 msgid "Right Sidebar"
 msgstr ""
 
-#: inc/settings.php:595
+#: inc/settings.php:599
 msgid "Left Sidebar"
 msgstr ""
 
-#: inc/settings.php:596
+#: inc/settings.php:600
 msgid "No Sidebar (Full Width)"
 msgstr ""
 
-#: inc/settings.php:601
+#: inc/settings.php:605
 msgid "Surface Presentation"
 msgstr ""
 
-#: inc/settings.php:606
+#: inc/settings.php:610
 msgid "Non-Border Mode (seamless borderless cards while keeping accessible form input contrast)"
 msgstr ""
 
-#: inc/settings.php:610
+#: inc/settings.php:614
 msgid "Smooth Radial Ambient Lighting behind Liquid Glass surfaces"
 msgstr ""
 
-#: inc/settings.php:614
+#: inc/settings.php:618
 msgid "Auto-rotate Lookbook Showcase hero (honors prefers-reduced-motion)"
 msgstr ""
 
-#: inc/settings.php:618
+#: inc/settings.php:622
 msgid "Display Latest Lookbook Journal / WordPress Posts below the front-page showcase"
 msgstr ""
 
-#: inc/settings.php:625
+#: inc/settings.php:629
 msgid "Corner Radius (0–24px)"
 msgstr ""
 
-#: inc/settings.php:636
+#: inc/settings.php:640
 msgid "Glass Surface Opacity (5–100%)"
 msgstr ""
 
-#: inc/settings.php:647
+#: inc/settings.php:651
 msgid "Liquid Glass Backdrop Blur (0–32px)"
 msgstr ""
 
-#: inc/settings.php:659
+#: inc/settings.php:663
 msgid "Palette Tokens (WCAG AA Contrast)"
 msgstr ""
 
-#: inc/settings.php:663
+#: inc/settings.php:667
 msgid "Canvas Background"
 msgstr ""
 
-#: inc/settings.php:664
+#: inc/settings.php:668
 msgid "Glass / Card Tint"
 msgstr ""
 
-#: inc/settings.php:665
+#: inc/settings.php:669
 msgid "Primary Accent"
 msgstr ""
 
-#: inc/settings.php:666
+#: inc/settings.php:670
 msgid "Accent Hover"
 msgstr ""
 
-#: inc/settings.php:667
+#: inc/settings.php:671
 msgid "Heading Ink"
 msgstr ""
 
-#: inc/settings.php:668
+#: inc/settings.php:672
 msgid "Body Text"
 msgstr ""
 
-#: inc/settings.php:669
+#: inc/settings.php:673
 msgid "Muted Caption"
 msgstr ""
 
-#: inc/settings.php:690
+#: inc/settings.php:694
 msgid "About Us Footer (Left Column)"
 msgstr ""
 
-#: inc/settings.php:692
+#: inc/settings.php:696
 msgid "Controls the About Us block rendered in the left column of the site footer, including provenance, Readystock & PO ETA, Threads handle, WhatsApp concierge link, and Jakarta location."
 msgstr ""
 
-#: inc/settings.php:697
+#: inc/settings.php:701
 msgid "Column Title"
 msgstr ""
 
-#: inc/settings.php:701
+#: inc/settings.php:705
 msgid "Established Line"
 msgstr ""
 
-#: inc/settings.php:705
+#: inc/settings.php:709
 msgid "Stock & Pre-Order Line"
 msgstr ""
 
-#: inc/settings.php:709
+#: inc/settings.php:713
 msgid "Curator Handle & Threads URL"
 msgstr ""
 
-#: inc/settings.php:711
+#: inc/settings.php:715
 msgid "By label"
 msgstr ""
 
-#: inc/settings.php:717
+#: inc/settings.php:721
 msgid "WhatsApp Display & International Digits"
 msgstr ""
 
-#: inc/settings.php:724
+#: inc/settings.php:728
 msgid "Location Label"
 msgstr ""
 
-#: inc/settings.php:728
+#: inc/settings.php:732
 msgid "Footer Copyright Text"
 msgstr ""
 
-#: inc/settings.php:737
+#: inc/settings.php:736
+msgid "Footer Credit & GitHub Link"
+msgstr ""
+
+#: inc/settings.php:748
 msgid "Interactive Lookbook Showcase"
 msgstr ""
 
-#: inc/settings.php:739
+#: inc/settings.php:750
 msgid "Leave any field blank to use the bundled WBrandedUSA showcase defaults. Custom images uploaded via the Media Library replace the bundled lookbook plates."
 msgstr ""
 
-#: inc/settings.php:744
+#: inc/settings.php:755
 msgid "Hero Eyebrow Tagline"
 msgstr ""
 
 #. translators: %d: Showcase look number (1-4).
-#: inc/settings.php:753
+#: inc/settings.php:764
 msgid "Look #%d Override"
 msgstr ""
 
 #. translators: %d: Look number
-#: inc/settings.php:764
+#: inc/settings.php:775
 msgid "Look %d Title"
 msgstr ""
 
 #. translators: %d: Look number
-#: inc/settings.php:772
+#: inc/settings.php:783
 msgid "Look %d Price"
 msgstr ""
 
-#: inc/settings.php:780
+#: inc/settings.php:791
 msgid "Bundled studio cutout active"
 msgstr ""
 
-#: inc/settings.php:784
+#: inc/settings.php:795
 msgid "Select Image"
 msgstr ""
 
-#: inc/settings.php:787
+#: inc/settings.php:798
 msgid "Reset"
 msgstr ""
 
-#: inc/settings.php:801
+#: inc/settings.php:812
 msgid "Technical SEO & Plugin Compatibility"
 msgstr ""
 
-#: inc/settings.php:803
+#: inc/settings.php:814
 msgid "WBrandedUSA keeps SEO, Schema.org JSON-LD, and /llms.txt cleanly separated in plugin territory so your site stays portable and 100% WordPress.org compliant."
 msgstr ""
 
-#: inc/settings.php:807
+#: inc/settings.php:818
 msgid "WBrandedUSA Companion Active"
 msgstr ""
 
 #. translators: %s: Active SEO plugin name.
-#: inc/settings.php:812
+#: inc/settings.php:823
 msgid "SEO Plugin Active: %s"
 msgstr ""
 
-#: inc/settings.php:822
+#: inc/settings.php:833
 msgid "Companion Installed (Inactive)"
 msgstr ""
 
-#: inc/settings.php:825
+#: inc/settings.php:836
 msgid "Ready for any WordPress.org SEO plugin"
 msgstr ""
 
-#: inc/settings.php:843
+#: inc/settings.php:854
 msgid "Save WBrandedUSA Settings"
 msgstr ""
 

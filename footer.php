@@ -136,7 +136,20 @@ $wbrandedusa_wa_url   = 'https://wa.me/' . rawurlencode( $wbrandedusa_opts['abou
 				?>
 			</p>
 			<p class="wbu-footer-tagline">
-				<?php esc_html_e( '100% Authentic New York Sourced · Jakarta, Indonesia', 'wbrandedusa' ); ?>
+				<span><?php esc_html_e( '100% Authentic New York Sourced · Jakarta, Indonesia', 'wbrandedusa' ); ?></span>
+				<?php if ( ! empty( $wbrandedusa_opts['footer_credit_label'] ) ) : ?>
+					<span class="wbu-footer-sep" aria-hidden="true">·</span>
+					<?php if ( ! empty( $wbrandedusa_opts['footer_credit_url'] ) ) : ?>
+						<a
+							href="<?php echo esc_url( $wbrandedusa_opts['footer_credit_url'] ); ?>"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="wbu-footer-credit-link"
+						><?php echo esc_html( $wbrandedusa_opts['footer_credit_label'] ); ?></a>
+					<?php else : ?>
+						<span class="wbu-footer-credit-link"><?php echo esc_html( $wbrandedusa_opts['footer_credit_label'] ); ?></span>
+					<?php endif; ?>
+				<?php endif; ?>
 			</p>
 		</div>
 	</div>
