@@ -1,0 +1,20 @@
+# WBrandedUSA
+
+> Authentic New York luxury fashion boutique established in 2024. Readystock in Jakarta, ID & Pre-Order ETA 3–4 Weeks. Curated by @windawinston.
+
+## Storefront Overview
+- [Interactive Lookbook Preview](https://arramuse-lab.github.io/WBrandedUSA/): Full-bleed studio lookbook with Liquid Glass, Studio Lookbook, Editorial Flat Box, and Midnight Gold Glass presets.
+- [GitHub Repository](https://github.com/arramuse-lab/WBrandedUSA): WordPress.org-compliant classic WordPress & WooCommerce theme source code (GPLv2+).
+
+## Featured Showcase Collection
+- **Karl Lagerfeld Paris — Logo-Tape Zip Sweater (Crimson Red)** — Readystock, Rp 2.450.000
+- **Karl Lagerfeld Paris — Noir Logo-Tape Sweater (Jet Black)** — Readystock, Rp 2.450.000
+- **Karl Lagerfeld Paris — Monogram Knit Cardigan (Black / Silver)** — PO 3-4 Weeks, Rp 2.890.000
+- **Karl Lagerfeld Paris — Choupette Stud Sweatshirt (Black / Crystal)** — PO 3-4 Weeks, Rp 2.250.000
+
+## About Us & Concierge
+- Established in New York, USA since 2024
+- Readystock & PO eta 3-4 Weeks
+- Curator: [@windawinston on Threads](https://www.threads.com/@windawinston)
+- WhatsApp Concierge: [+62 812-9859-9997](https://wa.me/628129859997)
+- Location: Jakarta, ID
