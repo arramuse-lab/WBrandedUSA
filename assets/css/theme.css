@@ -1975,6 +1975,14 @@ body.wbu-sidebar-left .wbu-content-grid.has-sidebar .wbu-sidebar {
 	padding: 12px 24px;
 }
 
+.is-style-wbrandedusa-studio-frame img {
+	padding: 8px;
+	border-radius: var(--wbu-radius);
+	background: var(--wbu-glass-bg);
+	border: 1px solid var(--wbu-border);
+	box-shadow: var(--wbu-shadow);
+}
+
 /* Pagination, Post Nav, Tags, Comments */
 .wbu-page-links {
 	display: flex;
@@ -2421,6 +2429,28 @@ body.wbu-borderless select {
 .wbu-copyright,
 .wbu-footer-tagline {
 	margin: 0;
+}
+
+.wbu-footer-tagline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.wbu-footer-sep {
+	opacity: 0.6;
+}
+
+.wbu-footer-credit-link {
+	font-weight: 600;
+	color: var(--wbu-heading);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.wbu-footer-credit-link:hover {
+	color: var(--wbu-accent);
 }
 
 /* ==========================================================================
