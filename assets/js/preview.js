@@ -96,7 +96,7 @@
 		var alpha = Math.round(Math.max(5, Math.min(100, state.glass_opacity))) / 100;
 		var navAlpha = Math.min(0.96, Math.max(alpha + 0.28, isDark ? 0.68 : 0.76)).toFixed(2);
 		var pillAlpha = Math.min(0.98, Math.max(alpha + 0.24, isDark ? 0.62 : 0.72)).toFixed(2);
-		var modalAlpha = Math.min(0.98, Math.max(alpha + 0.44, isDark ? 0.92 : 0.90)).toFixed(2);
+		var modalAlpha = Math.min(0.98, Math.max(alpha + 0.50, isDark ? 0.94 : 0.95)).toFixed(2);
 		var r = state.box_radius;
 		var pillR = Math.min(16, Math.max(r, r === 0 ? 0 : 12));
 		var btnR = (state.preset === 'studio-lookbook' || state.preset === 'flat-box') ? 0 : Math.min(999, Math.max(4, r));
