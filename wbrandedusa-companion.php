@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       WBrandedUSA Companion
  * Plugin URI:        https://github.com/arramuse-lab/WBrandedUSA
- * Description:       Optional theme-agnostic Technical SEO, connected Schema.org @graph JSON-LD, WooCommerce MerchantReturnPolicy enrichment, dynamic /llms.txt Agentic Browsing endpoint, 5-plugin Auto-Yield, and opt-in performance trimming for WBrandedUSA.
- * Version:           1.0.0
+ * Description:       Optional theme-agnostic Technical SEO, connected Schema.org @graph JSON-LD (with BreadcrumbList & BlogPosting), WooCommerce MerchantReturnPolicy enrichment, dynamic /llms.txt Agentic Browsing endpoint, 5-plugin Auto-Yield (Yoast, Rank Math, AIOSEO, SEOPress, TSF), and opt-in performance trimming for WBrandedUSA.
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Arramuse Lab
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBRANDEDUSA_COMPANION_VERSION', '1.0.0' );
+define( 'WBRANDEDUSA_COMPANION_VERSION', '1.0.1' );
 define( 'WBRANDEDUSA_COMPANION_DIR', plugin_dir_path( __FILE__ ) );
 
 require_once WBRANDEDUSA_COMPANION_DIR . 'includes/settings.php';

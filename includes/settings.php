@@ -65,6 +65,25 @@ function wbrandedusa_companion_sanitize_options( $input ) {
 		? $input['return_category']
 		: $defaults['return_category'];
 
+	$allowed_methods = array(
+		'https://schema.org/ReturnByMail',
+		'https://schema.org/ReturnInStore',
+		'https://schema.org/ReturnAtKiosk',
+	);
+	$method          = isset( $input['return_method'] ) && in_array( $input['return_method'], $allowed_methods, true )
+		? $input['return_method']
+		: $defaults['return_method'];
+
+	$allowed_fees = array(
+		'https://schema.org/FreeReturn',
+		'https://schema.org/ReturnFeesCustomerResponsibility',
+		'https://schema.org/OriginalShippingFees',
+		'https://schema.org/ReturnShippingFees',
+	);
+	$fees         = isset( $input['return_fees'] ) && in_array( $input['return_fees'], $allowed_fees, true )
+		? $input['return_fees']
+		: $defaults['return_fees'];
+
 	return array(
 		'seo_enabled'         => ! empty( $input['seo_enabled'] ) ? 1 : 0,
 		'llms_enabled'        => ! empty( $input['llms_enabled'] ) ? 1 : 0,
@@ -73,8 +92,8 @@ function wbrandedusa_companion_sanitize_options( $input ) {
 		'return_country'      => $country,
 		'return_days'         => isset( $input['return_days'] ) ? max( 0, min( 365, (int) $input['return_days'] ) ) : $defaults['return_days'],
 		'return_category'     => $cat,
-		'return_method'       => $defaults['return_method'],
-		'return_fees'         => $defaults['return_fees'],
+		'return_method'       => $method,
+		'return_fees'         => $fees,
 	);
 }
 
@@ -121,14 +140,14 @@ function wbrandedusa_companion_render_settings() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
 	}
-	$opts       = wbrandedusa_companion_get_options();
-	$has_seo    = wbrandedusa_companion_has_seo_plugin();
+	$opts    = wbrandedusa_companion_get_options();
+	$has_seo = wbrandedusa_companion_has_seo_plugin();
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'WBrandedUSA Companion Settings', 'wbrandedusa-companion' ); ?></h1>
 		<?php if ( $has_seo ) : ?>
 			<div class="notice notice-info inline">
-				<p><?php esc_html_e( 'Auto-Yield Active: A dedicated WordPress SEO plugin was detected. Built-in meta tags, Open Graph, canonicals, and Schema.org JSON-LD output have automatically yielded to prevent duplicate tags.', 'wbrandedusa-companion' ); ?></p>
+				<p><?php esc_html_e( 'Auto-Yield Active: A dedicated WordPress SEO plugin (Yoast SEO, Rank Math, AIOSEO, SEOPress, or The SEO Framework) was detected. Built-in meta descriptions, non-singular canonicals, wp_robots, Open Graph/Twitter Cards, Schema.org @graph JSON-LD, and WooCommerce MerchantReturnPolicy output have automatically yielded to prevent duplicate tags.', 'wbrandedusa-companion' ); ?></p>
 			</div>
 		<?php endif; ?>
 		<form method="post" action="options.php">
@@ -140,7 +159,7 @@ function wbrandedusa_companion_render_settings() {
 						<td>
 							<label>
 								<input type="checkbox" name="wbrandedusa_companion_options[seo_enabled]" value="1" <?php checked( $opts['seo_enabled'], 1 ); ?>>
-								<?php esc_html_e( 'Enable meta descriptions, Open Graph/Twitter cards, connected Schema.org @graph JSON-LD, and WooCommerce MerchantReturnPolicy (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, TSF).', 'wbrandedusa-companion' ); ?>
+								<?php esc_html_e( 'Enable meta descriptions, non-singular canonicals, wp_robots (noindex, follow on search & 404), Open Graph/Twitter Cards, connected Schema.org @graph JSON-LD (with BreadcrumbList), and WooCommerce MerchantReturnPolicy (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, TSF).', 'wbrandedusa-companion' ); ?>
 							</label>
 						</td>
 					</tr>
@@ -177,9 +196,40 @@ function wbrandedusa_companion_render_settings() {
 						</td>
 					</tr>
 					<tr>
+						<th scope="row"><label for="wbu-return-category"><?php esc_html_e( 'Return Policy Category', 'wbrandedusa-companion' ); ?></label></th>
+						<td>
+							<select id="wbu-return-category" name="wbrandedusa_companion_options[return_category]">
+								<option value="https://schema.org/MerchantReturnFiniteReturnWindow" <?php selected( $opts['return_category'], 'https://schema.org/MerchantReturnFiniteReturnWindow' ); ?>><?php esc_html_e( 'Finite Return Window', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/MerchantReturnNotPermitted" <?php selected( $opts['return_category'], 'https://schema.org/MerchantReturnNotPermitted' ); ?>><?php esc_html_e( 'Returns Not Permitted', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/MerchantReturnUnlimitedWindow" <?php selected( $opts['return_category'], 'https://schema.org/MerchantReturnUnlimitedWindow' ); ?>><?php esc_html_e( 'Unlimited Return Window', 'wbrandedusa-companion' ); ?></option>
+							</select>
+						</td>
+					</tr>
+					<tr>
 						<th scope="row"><label for="wbu-return-days"><?php esc_html_e( 'Return Window (Days)', 'wbrandedusa-companion' ); ?></label></th>
 						<td>
 							<input type="number" id="wbu-return-days" name="wbrandedusa_companion_options[return_days]" value="<?php echo (int) $opts['return_days']; ?>" min="0" max="365" class="small-text">
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="wbu-return-method"><?php esc_html_e( 'Return Method', 'wbrandedusa-companion' ); ?></label></th>
+						<td>
+							<select id="wbu-return-method" name="wbrandedusa_companion_options[return_method]">
+								<option value="https://schema.org/ReturnByMail" <?php selected( $opts['return_method'], 'https://schema.org/ReturnByMail' ); ?>><?php esc_html_e( 'Return by Mail', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/ReturnInStore" <?php selected( $opts['return_method'], 'https://schema.org/ReturnInStore' ); ?>><?php esc_html_e( 'Return in Store', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/ReturnAtKiosk" <?php selected( $opts['return_method'], 'https://schema.org/ReturnAtKiosk' ); ?>><?php esc_html_e( 'Return at Kiosk', 'wbrandedusa-companion' ); ?></option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="wbu-return-fees"><?php esc_html_e( 'Return Shipping Fees', 'wbrandedusa-companion' ); ?></label></th>
+						<td>
+							<select id="wbu-return-fees" name="wbrandedusa_companion_options[return_fees]">
+								<option value="https://schema.org/ReturnFeesCustomerResponsibility" <?php selected( $opts['return_fees'], 'https://schema.org/ReturnFeesCustomerResponsibility' ); ?>><?php esc_html_e( 'Customer Responsibility', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/FreeReturn" <?php selected( $opts['return_fees'], 'https://schema.org/FreeReturn' ); ?>><?php esc_html_e( 'Free Return', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/OriginalShippingFees" <?php selected( $opts['return_fees'], 'https://schema.org/OriginalShippingFees' ); ?>><?php esc_html_e( 'Original Shipping Fees', 'wbrandedusa-companion' ); ?></option>
+								<option value="https://schema.org/ReturnShippingFees" <?php selected( $opts['return_fees'], 'https://schema.org/ReturnShippingFees' ); ?>><?php esc_html_e( 'Return Shipping Fees', 'wbrandedusa-companion' ); ?></option>
+							</select>
 						</td>
 					</tr>
 				</tbody>

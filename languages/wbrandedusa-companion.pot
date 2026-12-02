@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WBrandedUSA Companion 1.0.0\n"
+"Project-Id-Version: WBrandedUSA Companion 1.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/arramuse-lab/WBrandedUSA/issues\n"
-"POT-Creation-Date: 2026-12-02 08:36+0000\n"
+"POT-Creation-Date: 2026-12-02 09:41+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -14,50 +14,112 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: includes/settings.php:106 includes/settings.php:107
+#. translators: 1: Term name, 2: Site name.
+#: includes/seo.php:96
+msgid "Browse %1$s curated on %2$s."
+msgstr ""
+
+#: includes/seo.php:151
+msgid "Home"
+msgstr ""
+
+#. translators: %s: Search query.
+#: includes/seo.php:193
+msgid "Search: %s"
+msgstr ""
+
+#: includes/settings.php:125 includes/settings.php:126
 msgid "WBrandedUSA Companion"
 msgstr ""
 
-#: includes/settings.php:128
+#: includes/settings.php:147
 msgid "WBrandedUSA Companion Settings"
 msgstr ""
 
-#: includes/settings.php:131
-msgid "Auto-Yield Active: A dedicated WordPress SEO plugin was detected. Built-in meta tags, Open Graph, canonicals, and Schema.org JSON-LD output have automatically yielded to prevent duplicate tags."
+#: includes/settings.php:150
+msgid "Auto-Yield Active: A dedicated WordPress SEO plugin (Yoast SEO, Rank Math, AIOSEO, SEOPress, or The SEO Framework) was detected. Built-in meta descriptions, non-singular canonicals, wp_robots, Open Graph/Twitter Cards, Schema.org @graph JSON-LD, and WooCommerce MerchantReturnPolicy output have automatically yielded to prevent duplicate tags."
 msgstr ""
 
-#: includes/settings.php:139
+#: includes/settings.php:158
 msgid "Technical SEO & Schema @graph"
 msgstr ""
 
-#: includes/settings.php:143
-msgid "Enable meta descriptions, Open Graph/Twitter cards, connected Schema.org @graph JSON-LD, and WooCommerce MerchantReturnPolicy (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, TSF)."
+#: includes/settings.php:162
+msgid "Enable meta descriptions, non-singular canonicals, wp_robots (noindex, follow on search & 404), Open Graph/Twitter Cards, connected Schema.org @graph JSON-LD (with BreadcrumbList), and WooCommerce MerchantReturnPolicy (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, TSF)."
 msgstr ""
 
-#: includes/settings.php:148
+#: includes/settings.php:167
 msgid "Agentic Browsing (/llms.txt)"
 msgstr ""
 
-#: includes/settings.php:152
+#: includes/settings.php:171
 msgid "Serve dynamic /llms.txt Markdown index (automatically yields if a physical llms.txt exists in ABSPATH)."
 msgstr ""
 
-#: includes/settings.php:157
+#: includes/settings.php:176
 msgid "Opt-In Performance Trimming"
 msgstr ""
 
-#: includes/settings.php:162
+#: includes/settings.php:181
 msgid "Remove legacy WordPress emoji scripts, generator tag, RSD, WLW manifest, and shortlink head tags."
 msgstr ""
 
-#: includes/settings.php:168
+#: includes/settings.php:187
 msgid "Dequeue unused core block CSS on non-singular archive/listing pages."
 msgstr ""
 
-#: includes/settings.php:174
+#: includes/settings.php:193
 msgid "WooCommerce Return Policy Country (ISO-2)"
 msgstr ""
 
-#: includes/settings.php:180
+#: includes/settings.php:199
+msgid "Return Policy Category"
+msgstr ""
+
+#: includes/settings.php:202
+msgid "Finite Return Window"
+msgstr ""
+
+#: includes/settings.php:203
+msgid "Returns Not Permitted"
+msgstr ""
+
+#: includes/settings.php:204
+msgid "Unlimited Return Window"
+msgstr ""
+
+#: includes/settings.php:209
 msgid "Return Window (Days)"
+msgstr ""
+
+#: includes/settings.php:215
+msgid "Return Method"
+msgstr ""
+
+#: includes/settings.php:218
+msgid "Return by Mail"
+msgstr ""
+
+#: includes/settings.php:219
+msgid "Return in Store"
+msgstr ""
+
+#: includes/settings.php:220
+msgid "Return at Kiosk"
+msgstr ""
+
+#: includes/settings.php:225 includes/settings.php:231
+msgid "Return Shipping Fees"
+msgstr ""
+
+#: includes/settings.php:228
+msgid "Customer Responsibility"
+msgstr ""
+
+#: includes/settings.php:229
+msgid "Free Return"
+msgstr ""
+
+#: includes/settings.php:230
+msgid "Original Shipping Fees"
 msgstr ""
