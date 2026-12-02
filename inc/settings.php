@@ -177,6 +177,7 @@ function wbrandedusa_get_default_options() {
 		'about_wa_display'     => 'WA 081298599997',
 		'about_wa_digits'      => '628129859997',
 		'about_location'       => '📍 Jakarta, ID',
+		'footer_copyright'     => 'Copyright @ Komara 2026',
 		'custom_hero_image_1'  => '',
 		'custom_hero_image_2'  => '',
 		'custom_hero_image_3'  => '',
@@ -288,6 +289,7 @@ function wbrandedusa_sanitize_options( $input ) {
 		'about_handle',
 		'about_wa_display',
 		'about_location',
+		'footer_copyright',
 		'showcase_title_1',
 		'showcase_price_1',
 		'showcase_title_2',
@@ -721,6 +723,10 @@ function wbrandedusa_render_settings_page() {
 						<tr>
 							<th scope="row"><label for="wbu-about-loc"><?php esc_html_e( 'Location Label', 'wbrandedusa' ); ?></label></th>
 							<td><input type="text" id="wbu-about-loc" name="wbrandedusa_options[about_location]" value="<?php echo esc_attr( $opts['about_location'] ); ?>" class="regular-text"></td>
+						</tr>
+						<tr>
+							<th scope="row"><label for="wbu-footer-copy"><?php esc_html_e( 'Footer Copyright Text', 'wbrandedusa' ); ?></label></th>
+							<td><input type="text" id="wbu-footer-copy" name="wbrandedusa_options[footer_copyright]" value="<?php echo esc_attr( $opts['footer_copyright'] ); ?>" class="regular-text" placeholder="Copyright @ Komara 2026"></td>
 						</tr>
 					</tbody>
 				</table>

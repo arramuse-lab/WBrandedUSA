@@ -129,8 +129,10 @@ $wbrandedusa_wa_url   = 'https://wa.me/' . rawurlencode( $wbrandedusa_opts['abou
 		<div class="wbu-container wbu-footer-bottom-inner">
 			<p class="wbu-copyright">
 				<?php
-				/* translators: 1: Current year, 2: Site title. */
-				echo esc_html( sprintf( __( '© %1$s %2$s. All rights reserved.', 'wbrandedusa' ), gmdate( 'Y' ), get_bloginfo( 'name' ) ) );
+				$wbrandedusa_copyright = ! empty( $wbrandedusa_opts['footer_copyright'] )
+					? $wbrandedusa_opts['footer_copyright']
+					: __( 'Copyright @ Komara 2026', 'wbrandedusa' );
+				echo esc_html( $wbrandedusa_copyright );
 				?>
 			</p>
 			<p class="wbu-footer-tagline">
