@@ -379,7 +379,7 @@ function wbrandedusa_build_dynamic_css() {
 	$alpha        = round( max( 5, min( 100, (int) $opts['glass_opacity'] ) ) / 100, 2 );
 	$nav_alpha    = round( min( 0.96, max( $alpha + 0.28, $is_dark ? 0.68 : 0.76 ) ), 2 );
 	$pill_alpha   = round( min( 0.98, max( $alpha + 0.24, $is_dark ? 0.62 : 0.72 ) ), 2 );
-	$modal_alpha  = round( min( 0.98, max( $alpha + 0.44, $is_dark ? 0.92 : 0.90 ) ), 2 );
+	$modal_alpha  = round( min( 0.98, max( $alpha + 0.50, $is_dark ? 0.94 : 0.95 ) ), 2 );
 	$blur_px      = (int) $opts['glass_blur'];
 	$radius_px    = (int) $opts['box_radius'];
 	$pill_radius  = min( 16, max( $radius_px, 0 === $radius_px ? 0 : 12 ) );
